@@ -1,0 +1,12 @@
+# Dependencies 
+node_modules/ 
+.sanity/ 
+ 
+# Environment variables 
+.env.local 
+.env 
+ 
+# Build outputs 
+.next/ 
+out/ 
+dist/ 
